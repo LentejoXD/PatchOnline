@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contenido Premium - PatchOnline</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilos adicionales para la página premium */
+        .premium-hero {
+            background: var(--gradient);
+            color: white;
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+        
+        .premium-features {
+            padding: 5rem 0;
+            background: white;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .feature-card {
+            background: #f8f9ff;
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 30px rgba(67, 97, 238, 0.1);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        .premium-content {
+            padding: 5rem 0;
+            background: #f5f7ff;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .content-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .content-thumbnail {
+            height: 200px;
+            background: var(--gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+        
+        .content-info {
+            padding: 1.5rem;
+        }
+        
+        .premium-support {
+            padding: 5rem 0;
+            background: white;
+        }
+        
+        .support-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #f8f9ff;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+        
+        .chat-messages {
+            height: 300px;
+            overflow-y: auto;
+            margin-bottom: 1rem;
+            padding: 1rem;
+            background: white;
+            border-radius: 10px;
+        }
+        
+        .message {
+            margin-bottom: 1rem;
+            padding: 0.8rem 1rem;
+            border-radius: 10px;
+            max-width: 80%;
+        }
+        
+        .message.user {
+            background: var(--primary);
+            color: white;
+            margin-left: auto;
+        }
+        
+        .message.agent {
+            background: #e9ecef;
+            color: var(--dark);
+        }
+        
+        .chat-input {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .chat-input input {
+            flex: 1;
+            padding: 0.8rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Patch<span>Online</span></h1>
+            </div>
+            <button class="nav-btn" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#servicios">Servicios</a></li>
+                    <li><a href="index.html#planes">Planes</a></li>
+                    <li><a href="index.html#mantenimiento">Mantenimiento</a></li>
+                    <li><a href="premium.html" class="active">Contenido Premium</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Premium -->
+    <section class="premium-hero">
+        <div class="container">
+            <h2>Área Premium Exclusiva</h2>
+            <p>Bienvenido al área exclusiva para clientes del Plan Empresarial</p>
+        </div>
+    </section>
+
+    <!-- Características Premium -->
+    <section class="premium-features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Beneficios Exclusivos</h2>
+                <p>Disfruta de ventajas especiales diseñadas para maximizar tu experiencia</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Videos Tutoriales</h3>
+                    <p>Acceso a contenido exclusivo con guías avanzadas de mantenimiento y optimización</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Soporte Prioritario</h3>
+                    <p>Atención inmediata 24/7 con nuestros especialistas más experimentados</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Herramientas Exclusivas</h3>
+                    <p>Software y utilidades premium para diagnóstico y optimización avanzada</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contenido Premium -->
+    <section class="premium-content">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contenido Exclusivo</h2>
+                <p>Material especializado para el mantenimiento profesional de tus equipos</p>
+            </div>
+            
+            <div class="content-grid">
+                <div class="content-card">
+                    <div class="content-thumbnail">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <div class="content-info">
+                        <h3>Optimización Avanzada de Windows</h3>
+                        <p>Aprende técnicas profesionales para maximizar el rendimiento de tu sistema operativo</p>
+                        <button class="btn btn-gradient" style="margin-top: 1rem; width: 100%;">Ver Tutorial</button>
+                    </div>
+                </div>
+                
+                <div class="content-card">
+                    <div class="content-thumbnail">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="content-info">
+                        <h3>Seguridad Corporativa</h3>
+                        <p>Implementa políticas de seguridad avanzadas para proteger tu infraestructura</p>
+                        <button class="btn btn-gradient" style="margin-top: 1rem; width: 100%;">Ver Tutorial</button>
+                    </div>
+                </div>
+                
+                <div class="content-card">
+                    <div class="content-thumbnail">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <div class="content-info">
+                        <h3>Gestión de Redes</h3>
+                        <p>Configuración y mantenimiento de redes corporativas para máximo rendimiento</p>
+                        <button class="btn btn-gradient" style="margin-top: 1rem; width: 100%;">Ver Tutorial</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soporte en Tiempo Real -->
+    <section class="premium-support">
+        <div class="container">
+            <div class="section-title">
+                <h2>Soporte en Tiempo Real</h2>
+                <p>Conecta directamente con nuestro equipo de especialistas</p>
+            </div>
+            
+            <div class="support-container">
+                <div class="chat-messages">
+                    <div class="message agent">
+                        <strong>Soporte Técnico:</strong> ¡Hola! Soy Carlos, especialista de PatchOnline. ¿En qué puedo ayudarte hoy?
+                    </div>
+                    <div class="message user">
+                        <strong>Tú:</strong> Hola Carlos, tengo un problema con el rendimiento de uno de nuestros servidores
+                    </div>
+                    <div class="message agent">
+                        <strong>Soporte Técnico:</strong> Claro, puedo ayudarte con eso. ¿Podrías darme más detalles sobre el problema?
+                    </div>
+                </div>
+                
+                <div class="chat-input">
+                    <input type="text" placeholder="Escribe tu mensaje aquí...">
+                    <button class="btn btn-gradient">Enviar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>PatchOnline</h3>
+                    <p>Expertos en soporte técnico y mantenimiento preventivo de computadoras con más de 10 años de experiencia en el sector.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Servicios</h3>
+                    <p>Reparación de Hardware</p>
+                    <p>Soporte de Software</p>
+                    <p>Mantenimiento Preventivo</p>
+                    <p>Consultoría Tecnológica</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-envelope"></i> info@patchonline.com</p>
+                    <p><i class="fas fa-phone-alt"></i> (506) 6015-1075</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Puntarenas, Costa Rica</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ChrisMedina - Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
